@@ -1,1 +1,1 @@
-Welcome to the doodle-soccer-public-sandbox wiki!
+Bienvenu dans la compétition!
